@@ -1,0 +1,12 @@
+# Core neural vocal-to-MIDI engines (Spotify Basic Pitch + OpenVPI/GAME ONNX Runtime)
+basic-pitch[onnx]>=0.3.3
+onnxruntime>=1.18
+numpy>=1.26,<2
+setuptools<81
+soundfile>=0.12
+
+# Optional: uncomment if you want --export-midi
+# pretty_midi>=0.2.10
+
+# Optional: uncomment if you want --separate (automatic vocal isolation from full songs)
+# audio-separator[cpu]>=0.24
